@@ -12,7 +12,7 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
-    name: generate-ocean-profile-metrics
+    name: generate-github-profile-3d-contrib
     steps:
       - uses: actions/checkout@v5
       - uses: yoshi389111/github-profile-3d-contrib@latest
@@ -20,16 +20,15 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
           SETTING_JSON: conf/ocean-3d-contrib.json
-      - name: Update Ocean Coding Habits Dashboard
-        run: python3 scripts/update_dashboard.py
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          USERNAME: ${{ github.repository_owner }}
+      - name: Re-layout 3D Calendar (Horizontal Bottom + Dual Top Charts)
+        run: python3 scripts/reformat_3d_contrib.py profile-3d-contrib/profile-ocean.svg
+      - name: Rebuild Unified Single-Frame Profile SVG
+        run: python3 scripts/build_unified_profile.py
       - name: Commit & Push
         run: |
           git config user.name github-actions
           git config user.email github-actions@github.com
-          git add -A profile-3d-contrib/ assets/dashboard.svg
-          if git commit -m "chore: update 3D ocean calendar and coding metrics"; then
+          git add -A profile-3d-contrib/ assets/profile-full.svg
+          if git commit -m "chore: update 3D ocean contribution calendar"; then
             git push
           fi

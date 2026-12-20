@@ -1661,7 +1661,7 @@
 @keyframes n886{0%{opacity:1;fill:#f8fafc}21.73%{opacity:1;fill:#f8fafc}21.75%,28.05%{opacity:0;fill:#ffffff}28.08%{opacity:1;fill:#ffffff}28.27%{opacity:1;fill:#f8fafc}100%{opacity:1;fill:#f8fafc}}.n886{animation:n886 72s linear infinite}
 @keyframes n887{0%{opacity:1;fill:#38bdf8}53.89%{opacity:1;fill:#38bdf8}53.91%,61.48%{opacity:0;fill:#ffffff}61.51%{opacity:1;fill:#ffffff}61.70%{opacity:1;fill:#38bdf8}100%{opacity:1;fill:#38bdf8}}.n887{animation:n887 72s linear infinite}
     </style>
-    <clipPath id="card-clip"><rect x="1" y="1" width="918" height="498" rx="14" ry="14" /></clipPath>
+    <clipPath id="card-clip"><path d="M 1,500 L 1,15 Q 1,1 15,1 L 905,1 Q 919,1 919,15 L 919,500 Z" /></clipPath>
     <clipPath id="portrait-clip"><rect x="10" y="10" width="376" height="446" rx="8" ry="8" /></clipPath>
     <linearGradient id="ocean-line" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#0284c7" stop-opacity="0.2" />
@@ -1695,7 +1695,8 @@
     </linearGradient>
   </defs>
 
-  <rect x="1" y="1" width="918" height="498" rx="14" ry="14" fill="#06090f" stroke="#1e3a5f" stroke-width="1.2" />
+  <path d="M 1,500 L 1,15 Q 1,1 15,1 L 905,1 Q 919,1 919,15 L 919,500 Z" fill="#06090f" />
+  <path d="M 1,500 L 1,15 Q 1,1 15,1 L 905,1 Q 919,1 919,15 L 919,500" fill="none" stroke="#1e3a5f" stroke-width="1.2" />
 
   <g clip-path="url(#card-clip)">
     <rect x="0" y="0" width="920" height="2" fill="url(#ocean-line)" />
