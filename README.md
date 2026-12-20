@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/dashboard.svg" alt="Jason Pham — Ocean Coding Habits & 2026 Highlights Dashboard" width="100%" />
+  <img src="./assets/dashboard.svg‎" alt="Jason Pham — Ocean Coding Habits & 2026 Highlights Dashboard" width="100%" />
   <br />
   <img src="./profile-3d-contrib/profile-ocean.svg‎" alt="Jason Pham — 3D Ocean Contribution Calendar" width="100%" />
   <br />
