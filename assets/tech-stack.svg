@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 208" width="920" height="208" role="img" aria-label="Mastered technologies and topics">
+  <defs>
+    <style>
+      .mono  { font-family: "JetBrains Mono", "Fira Code", "SF Mono", Menlo, Consolas, monospace; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 15px; font-weight: 600; fill: #38bdf8; }
+      .lbl   { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 9.5px; fill: #94a3b8; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="918" height="206" rx="14" ry="14" fill="#06090f" stroke="#1e3a5f" stroke-width="1.2" />
+  <g transform="translate(37, 32)">
+    <path d="M 0,4 C 4,-5 12,-5 16,1 C 13,-1 10,0 9,4 C 13,1 19,1 23,4" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linecap="round" />
+    <text x="32" y="4" class="title">Mastered technologies and topics</text>
+  </g>
+    <g transform="translate(37, 56)">
+      <rect width="54" height="48" rx="11" fill="#0284c7" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1" />
+      <rect x="1" y="1" width="52" height="24" rx="10" fill="#ffffff" fill-opacity="0.06" />
+      <text x="27.0" y="29" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#f8fafc">Py</text>
+      <text x="27.0" y="61" text-anchor="middle" class="lbl">Python</text>
+    </g>
+    <g transform="translate(103, 56)">
+      <rect width="54" height="48" rx="11" fill="#0c4a6e" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1" />
+      <rect x="1" y="1" width="52" height="24" rx="10" fill="#ffffff" fill-opacity="0.06" />
+      <text x="27.0" y="29" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#7dd3fc">SQL</text>
+      <text x="27.0" y="61" text-anchor="middle" class="lbl">SQL</text>
+    </g>
+    <g transform="translate(169, 56)">
+      <rect width="54" height="48" rx="11" fill="#0369a1" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1" />
+      <rect x="1" y="1" width="52" height="24" rx="10" fill="#ffffff" fill-opacity="0.06" />
+      <text x="27.0" y="29" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#f8fafc">R</text>
+      <text x="27.0" y="61" text-anchor="middle" class="lbl">R</text>
+    </g>
+    <g transform="translate(235, 56)">
+      <rect width="54" height="48" rx="11" fill="#1d4ed8" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1" />
+      <rect x="1" y="1" width="52" height="24" rx="10" fill="#ffffff" fill-opacity="0.06" />
+      <text x="27.0" y="29" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#e0f2fe">C++</text>
+      <text x="27.0" y="61" text-anchor="middle" class="lbl">C/C++</text>
+    </g>
+    <g transform="translate(301, 56)">
+      <rect width="54" height="48" rx="11" fill="#0284c7" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1" />
+      <rect x="1" y="1" width="52" height="24" rx="10" fill="#ffffff" fill-opacity="0.06" />
+      <text x="27.0" y="29" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#ffffff">TS</text>
+      <text x="27.0" y="61" text-anchor="middle" class="lbl">TypeScript</text>
+    </g>
+    <g transform="translate(367, 56)">
+      <rect width="54" height="48" rx="11" fill="#0c4a6e" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1" />
+      <rect x="1" y="1" width="52" height="24" rx="10" fill="#ffffff" fill-opacity="0.06" />
+      <text x="27.0" y="29" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#bae6fd">&lt;/&gt;</text>
+      <text x="27.0" y="61" text-anchor="middle" class="lbl">HTML/CSS</text>
+    </g>
+    <g transform="translate(433, 56)">
+      <rect width="54" height="48" rx="11" fill="#0ea5e9" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1" />
+      <rect x="1" y="1" width="52" height="24" rx="10" fill="#ffffff" fill-opacity="0.06" />
+      <text x="27.0" y="29" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#ffffff">PT</text>
+      <text x="27.0" y="61" text-anchor="middle" class="lbl">PyTorch</text>
+    </g>
+    <g transform="translate(499, 56)">
+      <rect width="54" height="48" rx="11" fill="#082f49" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1" />
+      <rect x="1" y="1" width="52" height="24" rx="10" fill="#ffffff" fill-opacity="0.06" />
+      <text x="27.0" y="29" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#f8fafc">pd</text>
+      <text x="27.0" y="61" text-anchor="middle" class="lbl">pandas</text>
+    </g>
+    <g transform="translate(565, 56)">
+      <rect width="54" height="48" rx="11" fill="#0369a1" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1" />
+      <rect x="1" y="1" width="52" height="24" rx="10" fill="#ffffff" fill-opacity="0.06" />
+      <text x="27.0" y="29" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#bae6fd">np</text>
+      <text x="27.0" y="61" text-anchor="middle" class="lbl">NumPy</text>
+    </g>
+    <g transform="translate(631, 56)">
+      <rect width="54" height="48" rx="11" fill="#0ea5e9" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1" />
+      <rect x="1" y="1" width="52" height="24" rx="10" fill="#ffffff" fill-opacity="0.06" />
+      <text x="27.0" y="29" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#f8fafc">sk</text>
+      <text x="27.0" y="61" text-anchor="middle" class="lbl">scikit</text>
+    </g>
+    <g transform="translate(697, 56)">
+      <rect width="54" height="48" rx="11" fill="#0284c7" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1" />
+      <rect x="1" y="1" width="52" height="24" rx="10" fill="#ffffff" fill-opacity="0.06" />
+      <text x="27.0" y="29" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#e0f2fe">XGB</text>
+      <text x="27.0" y="61" text-anchor="middle" class="lbl">XGBoost</text>
+    </g>
+    <g transform="translate(763, 56)">
+      <rect width="54" height="48" rx="11" fill="#0c4a6e" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1" />
+      <rect x="1" y="1" width="52" height="24" rx="10" fill="#ffffff" fill-opacity="0.06" />
+      <text x="27.0" y="29" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#7dd3fc">LGB</text>
+      <text x="27.0" y="61" text-anchor="middle" class="lbl">LightGBM</text>
+    </g>
+    <g transform="translate(829, 56)">
+      <rect width="54" height="48" rx="11" fill="#0369a1" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1" />
+      <rect x="1" y="1" width="52" height="24" rx="10" fill="#ffffff" fill-opacity="0.06" />
+      <text x="27.0" y="29" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#f8fafc">API</text>
+      <text x="27.0" y="61" text-anchor="middle" class="lbl">FastAPI</text>
+    </g>
+    <g transform="translate(37, 126)">
+      <rect width="54" height="48" rx="11" fill="#0c4a6e" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1" />
+      <rect x="1" y="1" width="52" height="24" rx="10" fill="#ffffff" fill-opacity="0.06" />
+      <text x="27.0" y="29" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#bae6fd">plt</text>
+      <text x="27.0" y="61" text-anchor="middle" class="lbl">Matplotlib</text>
+    </g>
+    <g transform="translate(103, 126)">
+      <rect width="54" height="48" rx="11" fill="#082f49" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1" />
+      <rect x="1" y="1" width="52" height="24" rx="10" fill="#ffffff" fill-opacity="0.06" />
+      <text x="27.0" y="29" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#7dd3fc">yf</text>
+      <text x="27.0" y="61" text-anchor="middle" class="lbl">yfinance</text>
+    </g>
+    <g transform="translate(169, 126)">
+      <rect width="54" height="48" rx="11" fill="#0284c7" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1" />
+      <rect x="1" y="1" width="52" height="24" rx="10" fill="#ffffff" fill-opacity="0.06" />
+      <text x="27.0" y="29" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#f8fafc">Re</text>
+      <text x="27.0" y="61" text-anchor="middle" class="lbl">React</text>
+    </g>
+    <g transform="translate(235, 126)">
+      <rect width="54" height="48" rx="11" fill="#0ea5e9" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1" />
+      <rect x="1" y="1" width="52" height="24" rx="10" fill="#ffffff" fill-opacity="0.06" />
+      <text x="27.0" y="29" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#ffffff">Dk</text>
+      <text x="27.0" y="61" text-anchor="middle" class="lbl">DuckDB</text>
+    </g>
+    <g transform="translate(301, 126)">
+      <rect width="54" height="48" rx="11" fill="#0369a1" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1" />
+      <rect x="1" y="1" width="52" height="24" rx="10" fill="#ffffff" fill-opacity="0.06" />
+      <text x="27.0" y="29" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#e0f2fe">DB</text>
+      <text x="27.0" y="61" text-anchor="middle" class="lbl">SQLite</text>
+    </g>
+    <g transform="translate(367, 126)">
+      <rect width="54" height="48" rx="11" fill="#0c4a6e" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1" />
+      <rect x="1" y="1" width="52" height="24" rx="10" fill="#ffffff" fill-opacity="0.06" />
+      <text x="27.0" y="29" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#38bdf8">ST</text>
+      <text x="27.0" y="61" text-anchor="middle" class="lbl">Spacetime</text>
+    </g>
+    <g transform="translate(433, 126)">
+      <rect width="54" height="48" rx="11" fill="#082f49" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1" />
+      <rect x="1" y="1" width="52" height="24" rx="10" fill="#ffffff" fill-opacity="0.06" />
+      <text x="27.0" y="29" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#bae6fd">TD</text>
+      <text x="27.0" y="61" text-anchor="middle" class="lbl">TigerData</text>
+    </g>
+    <g transform="translate(499, 126)">
+      <rect width="54" height="48" rx="11" fill="#0369a1" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1" />
+      <rect x="1" y="1" width="52" height="24" rx="10" fill="#ffffff" fill-opacity="0.06" />
+      <text x="27.0" y="29" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#7dd3fc">PQ</text>
+      <text x="27.0" y="61" text-anchor="middle" class="lbl">Parquet</text>
+    </g>
+    <g transform="translate(565, 126)">
+      <rect width="54" height="48" rx="11" fill="#0284c7" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1" />
+      <rect x="1" y="1" width="52" height="24" rx="10" fill="#ffffff" fill-opacity="0.06" />
+      <text x="27.0" y="29" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#ffffff">Git</text>
+      <text x="27.0" y="61" text-anchor="middle" class="lbl">Git/GitHub</text>
+    </g>
+    <g transform="translate(631, 126)">
+      <rect width="54" height="48" rx="11" fill="#0ea5e9" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1" />
+      <rect x="1" y="1" width="52" height="24" rx="10" fill="#ffffff" fill-opacity="0.06" />
+      <text x="27.0" y="29" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#f8fafc">Jup</text>
+      <text x="27.0" y="61" text-anchor="middle" class="lbl">Jupyter</text>
+    </g>
+    <g transform="translate(697, 126)">
+      <rect width="54" height="48" rx="11" fill="#0369a1" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1" />
+      <rect x="1" y="1" width="52" height="24" rx="10" fill="#ffffff" fill-opacity="0.06" />
+      <text x="27.0" y="29" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" fill="#e0f2fe">GCP</text>
+      <text x="27.0" y="61" text-anchor="middle" class="lbl">GCP</text>
+    </g>
+    <g transform="translate(763, 126)">
+      <rect width="54" height="48" rx="11" fill="#0284c7" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1" />
+      <rect x="1" y="1" width="52" height="24" rx="10" fill="#ffffff" fill-opacity="0.06" />
+      <text x="27.0" y="29" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#ffffff">Az</text>
+      <text x="27.0" y="61" text-anchor="middle" class="lbl">Azure</text>
+    </g>
+    <g transform="translate(829, 126)">
+      <rect width="54" height="48" rx="11" fill="#0ea5e9" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1" />
+      <rect x="1" y="1" width="52" height="24" rx="10" fill="#ffffff" fill-opacity="0.06" />
+      <text x="27.0" y="29" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#ffffff">VS</text>
+      <text x="27.0" y="61" text-anchor="middle" class="lbl">VS Code</text>
+    </g>
+</svg>

@@ -1,16 +1,27 @@
-## Hi there 👋
+<p align="center">
+  <a href="https://www.linkedin.com/in/pqtjs/">
+    <img src="./assets/profile-card.svg" alt="Jason Pham — Ocean Terminal Profile with Swimming Koi" width="100%" />
+  </a>
+</p>
 
-<!--
-**jasonpham2002/jasonpham2002** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="./assets/dashboard.svg" alt="Jason Pham — Ocean Coding Habits & 2026 Highlights Dashboard" width="100%" />
+  <br />
+  <img src="./profile-3d-contrib/profile-ocean.svg" alt="Jason Pham — 3D Ocean Contribution Calendar" width="100%" />
+  <br />
+  <img src="./assets/tech-stack.svg" alt="Jason Pham — Mastered Technologies and Topics" width="100%" />
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <a href="https://github.com/jasonpham2002/Quantitative-Trading-Backtester-ML-Market-Regime-Classifier">Quant Backtester &amp; Regime ML</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/jasonpham2002/LoanWick-HackUTD26">LoanWick (HackUTD '26)</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/pandas-dev/pandas">pandas-dev/pandas</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/pqtjs/">LinkedIn</a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <img src="./assets/japanese-waves.png" alt="Japanese Ukiyo-e Ocean Waves" width="100%" />
+</p>

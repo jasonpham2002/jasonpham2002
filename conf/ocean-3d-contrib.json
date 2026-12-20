@@ -1,0 +1,17 @@
+{
+  "type": "normal",
+  "fileName": "profile-ocean.svg",
+  "backgroundColor": "#06090f",
+  "foregroundColor": "#e2e8f0",
+  "strongColor": "#38bdf8",
+  "weakColor": "#64748b",
+  "radarColor": "#38bdf8",
+  "growingAnimation": true,
+  "contribColors": [
+    "#0f172a",
+    "#0c4a6e",
+    "#0284c7",
+    "#38bdf8",
+    "#f0f9ff"
+  ]
+}

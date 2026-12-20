@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 46" width="920" height="46" role="img" aria-label="Ocean wave divider">
+  <defs>
+    <style>
+      .w1 { animation: driftA 8s linear infinite; }
+      .w2 { animation: driftB 12s linear infinite; }
+      @keyframes driftA {
+        0%   { transform: translateX(0px); }
+        100% { transform: translateX(-230px); }
+      }
+      @keyframes driftB {
+        0%   { transform: translateX(-230px); }
+        100% { transform: translateX(0px); }
+      }
+    </style>
+    <clipPath id="footer-clip">
+      <rect x="1" y="1" width="918" height="44" rx="10" ry="10" />
+    </clipPath>
+  </defs>
+  <rect x="1" y="1" width="918" height="44" rx="10" ry="10" fill="#06090f" stroke="#1e3a5f" stroke-width="1" />
+  <g clip-path="url(#footer-clip)">
+    <path class="w1"
+          d="M 0,26 Q 57.5,14 115,26 T 230,26 T 345,26 T 460,26 T 575,26 T 690,26 T 805,26 T 920,26 T 1035,26 T 1150,26 L 1150,48 L 0,48 Z"
+          fill="#0c4a6e" opacity="0.45" />
+    <path class="w1"
+          d="M 0,26 Q 57.5,14 115,26 T 230,26 T 345,26 T 460,26 T 575,26 T 690,26 T 805,26 T 920,26 T 1035,26 T 1150,26"
+          fill="none" stroke="#38bdf8" stroke-width="1.4" opacity="0.85" />
+    <path class="w2"
+          d="M 0,32 Q 57.5,22 115,32 T 230,32 T 345,32 T 460,32 T 575,32 T 690,32 T 805,32 T 920,32 T 1035,32 T 1150,32"
+          fill="none" stroke="#f0f9ff" stroke-width="1" opacity="0.65" />
+  </g>
+</svg>
