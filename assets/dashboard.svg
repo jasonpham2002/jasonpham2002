@@ -18,143 +18,137 @@
   <rect x="1" y="1" width="918" height="450" rx="14" ry="14" fill="#06090f" stroke="#1e3a5f" stroke-width="1.2" />
   <rect x="1" y="1" width="918" height="2" rx="1" fill="url(#dash-top)" />
 
-  <!-- Section Header (matching reference icon + blue title) -->
   <g transform="translate(26, 34)">
     <path d="M 0,4 C 4,-5 12,-5 16,1 C 13,-1 10,0 9,4 C 13,1 19,1 23,4" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linecap="round" />
     <text x="32" y="4" class="title">Coding habits and recent activity</text>
   </g>
 
-  <!-- Chart 1: Commit activity per time of the day -->
   <text x="460" y="64" text-anchor="middle" class="sub">Commit activity per time of the day</text>
   <g>
     <text x="42.0" y="184.0" text-anchor="middle" class="lbl">00</text>
-    <rect x="36.0" y="138.0" width="12" height="28.0" rx="6" fill="#38bdf8" />
-    <text x="42.0" y="132.0" text-anchor="middle" class="cnt">6</text>
+    <rect x="36.0" y="143.9" width="12" height="22.1" rx="6" fill="#bae6fd" />
+    <text x="42.0" y="137.9" text-anchor="middle" class="cnt">5</text>
     <text x="78.2" y="184.0" text-anchor="middle" class="lbl">01</text>
-    <rect x="72.2" y="152.0" width="12" height="14.0" rx="6" fill="#bae6fd" />
-    <text x="78.2" y="146.0" text-anchor="middle" class="cnt">3</text>
+    <rect x="72.2" y="139.5" width="12" height="26.5" rx="6" fill="#38bdf8" />
+    <text x="78.2" y="133.5" text-anchor="middle" class="cnt">6</text>
     <text x="114.4" y="184.0" text-anchor="middle" class="lbl">02</text>
-    <rect x="108.4" y="154.0" width="12" height="12.0" rx="6" fill="#bae6fd" />
-    <text x="114.4" y="148.0" text-anchor="middle" class="cnt">1</text>
     <text x="150.6" y="184.0" text-anchor="middle" class="lbl">03</text>
+    <rect x="144.6" y="154.0" width="12" height="12.0" rx="6" fill="#bae6fd" />
+    <text x="150.6" y="148.0" text-anchor="middle" class="cnt">1</text>
     <text x="186.8" y="184.0" text-anchor="middle" class="lbl">04</text>
+    <rect x="180.8" y="154.0" width="12" height="12.0" rx="6" fill="#bae6fd" />
+    <text x="186.8" y="148.0" text-anchor="middle" class="cnt">2</text>
     <text x="223.0" y="184.0" text-anchor="middle" class="lbl">05</text>
+    <rect x="217.0" y="154.0" width="12" height="12.0" rx="6" fill="#bae6fd" />
+    <text x="223.0" y="148.0" text-anchor="middle" class="cnt">2</text>
     <text x="259.2" y="184.0" text-anchor="middle" class="lbl">06</text>
+    <rect x="253.2" y="154.0" width="12" height="12.0" rx="6" fill="#bae6fd" />
+    <text x="259.2" y="148.0" text-anchor="middle" class="cnt">1</text>
     <text x="295.4" y="184.0" text-anchor="middle" class="lbl">07</text>
+    <rect x="289.4" y="154.0" width="12" height="12.0" rx="6" fill="#bae6fd" />
+    <text x="295.4" y="148.0" text-anchor="middle" class="cnt">2</text>
     <text x="331.6" y="184.0" text-anchor="middle" class="lbl">08</text>
-    <rect x="325.6" y="154.0" width="12" height="12.0" rx="6" fill="#bae6fd" />
-    <text x="331.6" y="148.0" text-anchor="middle" class="cnt">1</text>
+    <rect x="325.6" y="148.3" width="12" height="17.7" rx="6" fill="#bae6fd" />
+    <text x="331.6" y="142.3" text-anchor="middle" class="cnt">4</text>
     <text x="367.8" y="184.0" text-anchor="middle" class="lbl">09</text>
-    <rect x="361.8" y="152.0" width="12" height="14.0" rx="6" fill="#bae6fd" />
-    <text x="367.8" y="146.0" text-anchor="middle" class="cnt">3</text>
+    <rect x="361.8" y="143.9" width="12" height="22.1" rx="6" fill="#bae6fd" />
+    <text x="367.8" y="137.9" text-anchor="middle" class="cnt">5</text>
     <text x="404.0" y="184.0" text-anchor="middle" class="lbl">10</text>
-    <rect x="398.0" y="142.7" width="12" height="23.3" rx="6" fill="#bae6fd" />
-    <text x="404.0" y="136.7" text-anchor="middle" class="cnt">5</text>
+    <rect x="398.0" y="104.1" width="12" height="61.9" rx="6" fill="#0ea5e9" />
+    <text x="404.0" y="98.1" text-anchor="middle" class="cnt">14</text>
     <text x="440.2" y="184.0" text-anchor="middle" class="lbl">11</text>
-    <rect x="434.2" y="133.3" width="12" height="32.7" rx="6" fill="#38bdf8" />
-    <text x="440.2" y="127.3" text-anchor="middle" class="cnt">7</text>
+    <rect x="434.2" y="143.9" width="12" height="22.1" rx="6" fill="#bae6fd" />
+    <text x="440.2" y="137.9" text-anchor="middle" class="cnt">5</text>
     <text x="476.4" y="184.0" text-anchor="middle" class="lbl">12</text>
-    <rect x="470.4" y="138.0" width="12" height="28.0" rx="6" fill="#38bdf8" />
-    <text x="476.4" y="132.0" text-anchor="middle" class="cnt">6</text>
     <text x="512.6" y="184.0" text-anchor="middle" class="lbl">13</text>
-    <rect x="506.6" y="128.7" width="12" height="37.3" rx="6" fill="#38bdf8" />
-    <text x="512.6" y="122.7" text-anchor="middle" class="cnt">8</text>
+    <rect x="506.6" y="82.0" width="12" height="84.0" rx="6" fill="#0284c7" />
+    <text x="512.6" y="76.0" text-anchor="middle" class="cnt">19</text>
     <text x="548.8" y="184.0" text-anchor="middle" class="lbl">14</text>
-    <rect x="542.8" y="110.0" width="12" height="56.0" rx="6" fill="#0ea5e9" />
-    <text x="548.8" y="104.0" text-anchor="middle" class="cnt">12</text>
     <text x="585.0" y="184.0" text-anchor="middle" class="lbl">15</text>
-    <rect x="579.0" y="119.3" width="12" height="46.7" rx="6" fill="#0ea5e9" />
-    <text x="585.0" y="113.3" text-anchor="middle" class="cnt">10</text>
+    <rect x="579.0" y="152.7" width="12" height="13.3" rx="6" fill="#bae6fd" />
+    <text x="585.0" y="146.7" text-anchor="middle" class="cnt">3</text>
     <text x="621.2" y="184.0" text-anchor="middle" class="lbl">16</text>
-    <rect x="615.2" y="124.0" width="12" height="42.0" rx="6" fill="#38bdf8" />
-    <text x="621.2" y="118.0" text-anchor="middle" class="cnt">9</text>
+    <rect x="615.2" y="154.0" width="12" height="12.0" rx="6" fill="#bae6fd" />
+    <text x="621.2" y="148.0" text-anchor="middle" class="cnt">1</text>
     <text x="657.4" y="184.0" text-anchor="middle" class="lbl">17</text>
-    <rect x="651.4" y="133.3" width="12" height="32.7" rx="6" fill="#38bdf8" />
-    <text x="657.4" y="127.3" text-anchor="middle" class="cnt">7</text>
+    <rect x="651.4" y="130.6" width="12" height="35.4" rx="6" fill="#38bdf8" />
+    <text x="657.4" y="124.6" text-anchor="middle" class="cnt">8</text>
     <text x="693.6" y="184.0" text-anchor="middle" class="lbl">18</text>
-    <rect x="687.6" y="138.0" width="12" height="28.0" rx="6" fill="#38bdf8" />
-    <text x="693.6" y="132.0" text-anchor="middle" class="cnt">6</text>
+    <rect x="687.6" y="143.9" width="12" height="22.1" rx="6" fill="#bae6fd" />
+    <text x="693.6" y="137.9" text-anchor="middle" class="cnt">5</text>
     <text x="729.8" y="184.0" text-anchor="middle" class="lbl">19</text>
-    <rect x="723.8" y="124.0" width="12" height="42.0" rx="6" fill="#38bdf8" />
-    <text x="729.8" y="118.0" text-anchor="middle" class="cnt">9</text>
+    <rect x="723.8" y="135.1" width="12" height="30.9" rx="6" fill="#38bdf8" />
+    <text x="729.8" y="129.1" text-anchor="middle" class="cnt">7</text>
     <text x="766.0" y="184.0" text-anchor="middle" class="lbl">20</text>
-    <rect x="760.0" y="100.7" width="12" height="65.3" rx="6" fill="#0ea5e9" />
-    <text x="766.0" y="94.7" text-anchor="middle" class="cnt">14</text>
+    <rect x="760.0" y="108.5" width="12" height="57.5" rx="6" fill="#0ea5e9" />
+    <text x="766.0" y="102.5" text-anchor="middle" class="cnt">13</text>
     <text x="802.2" y="184.0" text-anchor="middle" class="lbl">21</text>
-    <rect x="796.2" y="82.0" width="12" height="84.0" rx="6" fill="#0284c7" />
-    <text x="802.2" y="76.0" text-anchor="middle" class="cnt">18</text>
+    <rect x="796.2" y="108.5" width="12" height="57.5" rx="6" fill="#0ea5e9" />
+    <text x="802.2" y="102.5" text-anchor="middle" class="cnt">13</text>
     <text x="838.4" y="184.0" text-anchor="middle" class="lbl">22</text>
-    <rect x="832.4" y="96.0" width="12" height="70.0" rx="6" fill="#0284c7" />
-    <text x="838.4" y="90.0" text-anchor="middle" class="cnt">15</text>
+    <rect x="832.4" y="90.8" width="12" height="75.2" rx="6" fill="#0284c7" />
+    <text x="838.4" y="84.8" text-anchor="middle" class="cnt">17</text>
     <text x="874.6" y="184.0" text-anchor="middle" class="lbl">23</text>
-    <rect x="868.6" y="114.7" width="12" height="51.3" rx="6" fill="#0ea5e9" />
-    <text x="874.6" y="108.7" text-anchor="middle" class="cnt">11</text>
+    <rect x="868.6" y="108.5" width="12" height="57.5" rx="6" fill="#0ea5e9" />
+    <text x="874.6" y="102.5" text-anchor="middle" class="cnt">13</text>
   </g>
 
-  <!-- Chart 2 (Left): Commit activity per day -->
   <text x="226" y="226" text-anchor="middle" class="sub">Commit activity per day</text>
   <g>
     <text x="64.0" y="352.0" text-anchor="middle" class="lbl">Sun</text>
-    <rect x="57.5" y="283.9" width="13" height="50.1" rx="6.5" fill="#0ea5e9" />
-    <text x="64.0" y="277.9" text-anchor="middle" class="cnt">18</text>
+    <rect x="57.5" y="285.2" width="13" height="48.8" rx="6.5" fill="#0ea5e9" />
+    <text x="64.0" y="279.2" text-anchor="middle" class="cnt">25</text>
     <text x="118.0" y="352.0" text-anchor="middle" class="lbl">Mon</text>
-    <rect x="111.5" y="267.1" width="13" height="66.9" rx="6.5" fill="#0284c7" />
-    <text x="118.0" y="261.1" text-anchor="middle" class="cnt">24</text>
+    <rect x="111.5" y="310.6" width="13" height="23.4" rx="6.5" fill="#38bdf8" />
+    <text x="118.0" y="304.6" text-anchor="middle" class="cnt">12</text>
     <text x="172.0" y="352.0" text-anchor="middle" class="lbl">Tue</text>
-    <rect x="165.5" y="275.5" width="13" height="58.5" rx="6.5" fill="#0ea5e9" />
-    <text x="172.0" y="269.5" text-anchor="middle" class="cnt">21</text>
+    <rect x="165.5" y="322.0" width="13" height="12.0" rx="6.5" fill="#bae6fd" />
+    <text x="172.0" y="316.0" text-anchor="middle" class="cnt">1</text>
     <text x="226.0" y="352.0" text-anchor="middle" class="lbl">Wed</text>
-    <rect x="219.5" y="256.0" width="13" height="78.0" rx="6.5" fill="#0284c7" />
-    <text x="226.0" y="250.0" text-anchor="middle" class="cnt">28</text>
+    <rect x="219.5" y="281.4" width="13" height="52.7" rx="6.5" fill="#0ea5e9" />
+    <text x="226.0" y="275.4" text-anchor="middle" class="cnt">27</text>
     <text x="280.0" y="352.0" text-anchor="middle" class="lbl">Thu</text>
-    <rect x="273.5" y="281.1" width="13" height="52.9" rx="6.5" fill="#0ea5e9" />
-    <text x="280.0" y="275.1" text-anchor="middle" class="cnt">19</text>
+    <rect x="273.5" y="310.6" width="13" height="23.4" rx="6.5" fill="#38bdf8" />
+    <text x="280.0" y="304.6" text-anchor="middle" class="cnt">12</text>
     <text x="334.0" y="352.0" text-anchor="middle" class="lbl">Fri</text>
-    <rect x="327.5" y="272.7" width="13" height="61.3" rx="6.5" fill="#0284c7" />
-    <text x="334.0" y="266.7" text-anchor="middle" class="cnt">22</text>
+    <rect x="327.5" y="277.4" width="13" height="56.5" rx="6.5" fill="#0ea5e9" />
+    <text x="334.0" y="271.4" text-anchor="middle" class="cnt">29</text>
     <text x="388.0" y="352.0" text-anchor="middle" class="lbl">Sat</text>
-    <rect x="381.5" y="289.4" width="13" height="44.6" rx="6.5" fill="#0ea5e9" />
-    <text x="388.0" y="283.4" text-anchor="middle" class="cnt">16</text>
+    <rect x="381.5" y="256.0" width="13" height="78.0" rx="6.5" fill="#0284c7" />
+    <text x="388.0" y="250.0" text-anchor="middle" class="cnt">40</text>
   </g>
 
-  <!-- Chart 3 (Right): Language activity -->
   <text x="688" y="226" text-anchor="middle" class="sub">Language activity</text>
   <g>
-    <text x="590" y="268" text-anchor="end" class="lbl">Python</text>
-    <rect x="602.0" y="258" width="153.6" height="12" rx="6" fill="#0284c7" />
-    <text x="763.6" y="268" class="cnt">64%</text>
-    <text x="590" y="290" text-anchor="end" class="lbl">Jupyter Notebook</text>
-    <rect x="602.0" y="280" width="43.2" height="12" rx="6" fill="#0ea5e9" />
-    <text x="653.2" y="290" class="cnt">18%</text>
+    <text x="590" y="268" text-anchor="end" class="lbl">Jupyter Notebook</text>
+    <rect x="602.0" y="258" width="165.6" height="12" rx="6" fill="#0284c7" />
+    <text x="775.6" y="268" class="cnt">69%</text>
+    <text x="590" y="290" text-anchor="end" class="lbl">Python</text>
+    <rect x="602.0" y="280" width="28.8" height="12" rx="6" fill="#0ea5e9" />
+    <text x="638.8" y="290" class="cnt">12%</text>
     <text x="590" y="312" text-anchor="end" class="lbl">TypeScript</text>
     <rect x="602.0" y="302" width="26.4" height="12" rx="6" fill="#38bdf8" />
     <text x="636.4" y="312" class="cnt">11%</text>
-    <text x="590" y="334" text-anchor="end" class="lbl">C++</text>
-    <rect x="602.0" y="324" width="12.0" height="12" rx="6" fill="#7dd3fc" />
-    <text x="622.0" y="334" class="cnt">5%</text>
-    <text x="590" y="356" text-anchor="end" class="lbl">SQL</text>
-    <rect x="602.0" y="346" width="6.0" height="12" rx="6" fill="#bae6fd" />
-    <text x="616.0" y="356" class="cnt">2%</text>
+    <text x="590" y="334" text-anchor="end" class="lbl">JavaScript</text>
+    <rect x="602.0" y="324" width="9.6" height="12" rx="6" fill="#7dd3fc" />
+    <text x="619.6" y="334" class="cnt">4%</text>
+    <text x="590" y="356" text-anchor="end" class="lbl">HTML</text>
+    <rect x="602.0" y="346" width="7.2" height="12" rx="6" fill="#bae6fd" />
+    <text x="617.2" y="356" class="cnt">3%</text>
   </g>
 
-  <!-- Compact 2026 Highlights Strip inside the Dashboard -->
   <line x1="26" y1="368" x2="894" y2="368" stroke="#1e3a5f" stroke-width="1" opacity="0.65" />
   <g transform="translate(26, 382)">
     <text x="0" y="12" class="mono" font-size="11.5" font-weight="700" fill="#38bdf8">2026 HIGHLIGHTS</text>
-
-    <!-- 3 compact ocean columns -->
     <g transform="translate(0, 22)">
-      <!-- 1: HackUTD Win + LoanWick (<=8 words) -->
       <circle cx="5" cy="8" r="3.5" fill="#38bdf8" />
       <text x="16" y="12" class="sans" font-size="12" font-weight="600" fill="#f8fafc">HackUTD '26 · 2nd Place (Goldman Sachs)</text>
       <text x="16" y="28" class="sans" font-size="11" fill="#94a3b8">LoanWick: AI commercial loan review and collateral portal</text>
 
-      <!-- 2: First Open-Source Contribution -->
       <circle cx="385" cy="8" r="3.5" fill="#7dd3fc" />
       <text x="396" y="12" class="sans" font-size="12" font-weight="600" fill="#f8fafc">First Open-Source Contrib</text>
       <text x="396" y="28" class="mono" font-size="11" fill="#bae6fd">pandas-dev/pandas</text>
 
-      <!-- 3: First Internship at FlyRankAI (<=3 words role) -->
       <circle cx="622" cy="8" r="3.5" fill="#f8fafc" />
       <text x="633" y="12" class="sans" font-size="12" font-weight="600" fill="#f8fafc">First Internship · FlyRankAI</text>
       <text x="633" y="28" class="mono" font-size="11" fill="#38bdf8">Machine Learning Intern</text>
